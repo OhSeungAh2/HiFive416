@@ -18,10 +18,6 @@ function Header() {
         setIsMenuOpen(false)
     }
 
-    function sectionLink(target: string) {
-        return { pathname: '/', state: { scrollTo: target } }
-    }
-
     return (
         <header className={styles.header}>
             <div className={`${styles.inner} container`}>
@@ -50,11 +46,21 @@ function Header() {
                     }}
                 >
                     {menuItems.map((item) => (
-                        <Link key={item.target} to={sectionLink(item.target)} onClick={closeMenu}>
+                        <Link
+                            key={item.target}
+                            to="/"
+                            state={{ scrollTo: item.target }}
+                            onClick={closeMenu}
+                        >
                             {item.label}
                         </Link>
                     ))}
-                    <Link className={styles.contactLink} to={sectionLink('contact')} onClick={closeMenu}>
+                    <Link
+                        className={styles.contactLink}
+                        to="/"
+                        state={{ scrollTo: 'contact' }}
+                        onClick={closeMenu}
+                    >
                         Say Hi!
                     </Link>
                 </nav>
