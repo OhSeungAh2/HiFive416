@@ -1,0 +1,106 @@
+.header {
+    position: sticky;
+    z-index: var(--z-header);
+    top: 0;
+    height: var(--header-height);
+    border-bottom: 1px solid var(--color-border);
+    background: var(--color-background);
+}
+
+.inner {
+    display: flex;
+    height: 100%;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand {
+    color: var(--color-text);
+    font-family: var(--font-display);
+    font-size: var(--font-size-subtitle);
+    font-weight: var(--font-weight-bold);
+    letter-spacing: var(--letter-spacing-tight);
+    white-space: nowrap;
+}
+
+.brand span {
+    color: var(--color-accent);
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: var(--space-8);
+}
+
+.navigation a {
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-small);
+    font-weight: var(--font-weight-medium);
+    transition: color var(--transition-fast) ease;
+}
+
+.navigation a:hover {
+    color: var(--color-accent);
+}
+
+.navigation .contactLink {
+    padding: var(--space-2) var(--space-6);
+    border: 1px solid var(--color-accent);
+    border-radius: var(--radius-full);
+    color: var(--color-accent);
+}
+
+.navigation .contactLink:hover {
+    color: var(--color-white);
+    background: var(--color-accent);
+}
+
+.menuToggle {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: var(--radius-small);
+    color: var(--color-text);
+}
+
+.menuToggle svg {
+    width: 24px;
+    height: 24px;
+}
+
+@media (max-width: 768px) {
+    .menuToggle {
+        display: inline-flex;
+    }
+
+    .navigation {
+        position: absolute;
+        top: calc(100% + 1px);
+        right: 0;
+        left: 0;
+        display: none;
+        align-items: stretch;
+        gap: 0;
+        padding: var(--space-2) var(--page-gutter) var(--space-4);
+        border-bottom: 1px solid var(--color-border);
+        background: var(--color-background);
+    }
+
+    .navigationOpen {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .navigation a {
+        padding: var(--space-3) 0;
+    }
+
+    .navigation .contactLink {
+        align-self: flex-start;
+        margin-top: var(--space-2);
+        padding: var(--space-2) var(--space-6);
+    }
+}

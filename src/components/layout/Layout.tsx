@@ -1,18 +1,20 @@
-import type { ReactNode } from 'react'
+import { Outlet } from 'react-router-dom'
 import Footer from './Footer'
 import Header from './Header'
+import styles from './Layout.module.css'
 
-type LayoutProps = {
-    children?: ReactNode
-}
-
-function Layout({ children }: LayoutProps) {
+function Layout() {
     return (
-        <>
+        <div className={styles.layout}>
+            <a className={styles.skipLink} href="#main-content">
+                본문으로 건너뛰기
+            </a>
             <Header />
-            <main>{children}</main>
+            <main id="main-content" className={styles.main}>
+                <Outlet />
+            </main>
             <Footer />
-        </>
+        </div>
     )
 }
 
