@@ -1,0 +1,66 @@
+:root {
+    color-scheme: light;
+
+    --color-primary: #F7B8C5;
+    --color-accent: #F0648C;
+    --color-background: #FFF7F8;
+    --color-yellow: #FFD86B;
+    --color-lavender: #C9B6F2;
+    --color-sky: #C9DFF4;
+    --color-mint: #CEE5D6;
+    --color-white: #FFFFFF;
+    --color-text: #302A30;
+    --color-text-secondary: #756B73;
+    --color-border: #EEDDE3;
+
+    --font-body: 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+    --font-display: 'Fredoka', 'Trebuchet MS', sans-serif;
+    --font-accent: 'Caveat', 'Segoe Print', cursive;
+
+    --font-size-caption: 0.75rem;
+    --font-size-small: 0.875rem;
+    --font-size-body: 1rem;
+    --font-size-subtitle: 1.25rem;
+    --font-size-section: clamp(2rem, 4vw, 3.5rem);
+    --font-size-display: clamp(3rem, 7vw, 6rem);
+    --font-weight-regular: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+    --line-height-tight: 1.15;
+    --line-height-heading: 1.3;
+    --line-height-body: 1.6;
+    --letter-spacing-tight: -0.04em;
+    --letter-spacing-normal: 0;
+
+    --content-max-width: 1440px;
+    --header-height: 80px;
+    --section-space: 120px;
+    --page-gutter: 48px;
+
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 12px;
+    --space-4: 16px;
+    --space-6: 24px;
+    --space-8: 32px;
+    --space-12: 48px;
+    --space-16: 64px;
+    --space-20: 80px;
+    --space-30: 120px;
+
+    --radius-small: 8px;
+    --radius-medium: 16px;
+    --radius-large: 24px;
+    --radius-extra-large: 32px;
+    --radius-full: 999px;
+
+    --transition-fast: 150ms;
+    --transition-normal: 300ms;
+    --transition-slow: 500ms;
+
+    --z-header: 100;
+    --z-dropdown: 200;
+    --z-overlay: 300;
+    --z-modal: 400;
+}

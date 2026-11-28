@@ -1,0 +1,80 @@
+:root {
+    font-family: var(--font-body);
+    font-size: var(--font-size-body);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-body);
+    letter-spacing: var(--letter-spacing-normal);
+    color: var(--color-text);
+    background: var(--color-background);
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+    min-height: 100vh;
+    min-height: 100svh;
+    overflow-x: hidden;
+}
+
+#root {
+    min-height: 100vh;
+    min-height: 100svh;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-weight: var(--font-weight-bold);
+    line-height: var(--line-height-heading);
+    letter-spacing: var(--letter-spacing-tight);
+}
+
+small,
+figcaption {
+    font-size: var(--font-size-small);
+    line-height: var(--line-height-body);
+}
+
+::selection {
+    color: var(--color-text);
+    background: var(--color-primary);
+}
+
+.container {
+    width: min(100% - (var(--page-gutter) * 2), var(--content-max-width));
+    margin-inline: auto;
+}
+
+.section {
+    padding-block: var(--section-space);
+}
+
+@media (max-width: 1024px) {
+    :root {
+        --page-gutter: 32px;
+        --section-space: 96px;
+    }
+}
+
+@media (max-width: 768px) {
+    :root {
+        --page-gutter: 20px;
+        --section-space: 72px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
